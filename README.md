@@ -11,11 +11,13 @@
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ![Semester](https://img.shields.io/badge/Semester-7-blue)
 ![Academic Year](https://img.shields.io/badge/Academic_Year-2026%2F2027-orange)
+![Praktikum](https://img.shields.io/badge/Praktikum-9_Modul-2EA44F?style=for-the-badge&logo=github&logoColor=white)
 
 </div>
 
@@ -78,7 +80,8 @@ Android secara sistematis dan terstruktur.
 | 04 | Modul 4 | activity android | [📂 Lihat Folder](./modul_4/) |
 | 05 | Modul 5 | intent android | [📂 Lihat Folder](./modul_5/) |
 | 06 | Modul 6 | fragment android | [📂 Lihat Folder](./modul_6/) |
-| 07 | Modul 7 | database android | [📂 Lihat Folder](./modul_7/) |
+| 07 | Modul 7 | database android | [📂 Lihat Folder](./modul_7/) 
+| 08 | Modul 8 | web service android | [📂 Lihat Folder](./modul_8/) |
 
 > Daftar praktikum diperbarui secara berkala sesuai 
 > dengan materi dan kegiatan praktikum yang diselesaikan.
@@ -94,6 +97,8 @@ Android secara sistematis dan terstruktur.
 | Java | Bahasa pemrograman aplikasi Android |
 | XML | Perancangan antarmuka pengguna |
 | Gradle | Build system dan pengelolaan dependensi |
+| SQLite | Penyimpanan dan pengelolaan database lokal |
+| RecyclerView | Menampilkan daftar data secara dinamis |
 | Android SDK | Perangkat pengembangan aplikasi Android |
 | Git | Pengelolaan versi source code |
 | GitHub | Penyimpanan dan dokumentasi repository |
@@ -112,6 +117,7 @@ Android secara sistematis dan terstruktur.
 ├── modul_5/
 ├── modul_6/
 ├── modul_7/
+├── modul_8/
 │
 └── README.md
 ```
